@@ -2,7 +2,7 @@
 
 # MelonMc
   
-LemonMc – a Minecraft server core written in pure Rust
+MlemonMc – a Minecraft server core written in pure Rust
 </div>
 <div>
   
