@@ -1,0 +1,17 @@
+- [ ] Host
+- [ ] Server Status
+- [ ] Packet Compression
+- [ ] Permissions
+- [ ] Chat
+- [ ] Commands 
+- [ ] Players
+- [ ] Skins
+- [ ] Port blocks
+- [ ] Entitys
+- [ ] World generation
+- [ ] Structures
+- [ ] Events
+- [ ] Particles
+- [ ] Effects
+- [ ] Plugin-api
+- [ ] 
